@@ -9,7 +9,7 @@ import { exportModule } from "../src/export.ts";
 import { Describe, Details, TextFile, declare } from "../src/index.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const tmp = mkdtempSync(join(here, "fixtures/.details-tmp-"));
+const tmp = mkdtempSync(join(here, "fixtures/details-tmp-"));
 afterAll(() => rmSync(tmp, { recursive: true, force: true }));
 
 describe("description and details (SPEC §14.7)", () => {
