@@ -13,7 +13,7 @@
     "@docuconf/core": "*"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
-    "typescript": "^5.9.3"
+    "@types/node": "^22.20.8",
+    "typescript": "^6.0.3"
   }
 }
